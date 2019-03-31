@@ -16,5 +16,5 @@ A data structure is a format and algorithm that is used to store and manage data
 - Skip List
 - Set
 - Map (aka Dictionary)
-- Omnitree
 - KD Tree
+- Omnitree
