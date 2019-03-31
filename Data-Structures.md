@@ -4,5 +4,17 @@ A data structure is a format and algorithm that is used to store and manage data
 
 ## List Of Data Structures
 
+- Tuple [Link]
 - Array [Indexed]
 - List [Addable]
+- Stack [FirstInLastOut]
+- Queue [FirstInFirstOut]
+- Heap
+- AVL Tree
+- Red Black Tree
+- B Tree
+- Skip List
+- Set
+- Map (aka Dictionary)
+- Omnitree
+- KD Tree
