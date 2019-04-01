@@ -6,3 +6,4 @@
     - [Stack](https://github.com/ZacharyPatten/Towel/wiki/Stack)
     - [Queue](https://github.com/ZacharyPatten/Towel/wiki/Queue)
     - [Heap](https://github.com/ZacharyPatten/Towel/wiki/Heap)
+    - [AVL Tree](https://github.com/ZacharyPatten/Towel/wiki/AVL-Tree)
