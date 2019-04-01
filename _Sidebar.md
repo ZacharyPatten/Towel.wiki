@@ -1,5 +1,6 @@
 - [Home](https://github.com/ZacharyPatten/Towel/wiki)
 - [Data Structures](https://github.com/ZacharyPatten/Towel/wiki/Data-Structures)
+    - [Link](https://github.com/ZacharyPatten/Towel/wiki/Link)
     - [Array](https://github.com/ZacharyPatten/Towel/wiki/Array)
     - [List](https://github.com/ZacharyPatten/Towel/wiki/List)
     - [Stack](https://github.com/ZacharyPatten/Towel/wiki/Stack)
