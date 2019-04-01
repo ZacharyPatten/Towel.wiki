@@ -1,0 +1,1 @@
+An omnitree is an N-D spacial partitioning tree. It allows sorting along multiple dimensions.
