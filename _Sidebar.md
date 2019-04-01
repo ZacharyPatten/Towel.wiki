@@ -8,3 +8,4 @@
     - [Heap](https://github.com/ZacharyPatten/Towel/wiki/Heap)
     - [AVL Tree](https://github.com/ZacharyPatten/Towel/wiki/AVL-Tree)
     - [Red Black Tree](https://github.com/ZacharyPatten/Towel/wiki/Red-Black-Tree)
+    - [Omnitree](https://github.com/ZacharyPatten/Towel/wiki/Omnitree)
