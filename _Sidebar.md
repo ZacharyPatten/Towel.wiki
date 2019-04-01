@@ -3,3 +3,4 @@
     - [Array](https://github.com/ZacharyPatten/Towel/wiki/Array)
     - [List](https://github.com/ZacharyPatten/Towel/wiki/List)
     - [Stack](https://github.com/ZacharyPatten/Towel/wiki/Stack)
+    - [Queue](https://github.com/ZacharyPatten/Towel/wiki/Queue)
