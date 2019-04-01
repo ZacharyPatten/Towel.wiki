@@ -5,3 +5,4 @@
     - [List](https://github.com/ZacharyPatten/Towel/wiki/List)
     - [Stack](https://github.com/ZacharyPatten/Towel/wiki/Stack)
     - [Queue](https://github.com/ZacharyPatten/Towel/wiki/Queue)
+    - [Heap](https://github.com/ZacharyPatten/Towel/wiki/Heap)
