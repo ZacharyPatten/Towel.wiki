@@ -34,9 +34,11 @@ public class Employee
     public DateTime StartDate;
 }
 
+// construction
 IOmnitreePoints<Employee, string> omnitree = new OmnitreePointsLinked<Employee, string>(
     (Employee employee, out string firstName) => { firstName = employee.FirstName; });
 
+// adding
 omnitree.Add(new Employee()
 {
     FirstName = "Dixie",
@@ -53,8 +55,12 @@ omnitree.Add(new Employee()
     StartDate = new DateTime(2013, 8, 20),
 });
 
+// spacial querying
 // print all the employees with first names from "A" to "F"
 omnitree.Stepper(employee => Console.WriteLine(employee.FirstName), "A", "F");
+
+// removing
+omnitree.Remove("F", "Z");
 ```
 ## 2-Dimensional Omnitree (aka Quadtree)
 
