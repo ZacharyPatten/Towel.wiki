@@ -12,11 +12,36 @@ The maximum number of children any node will have in an SPT is equal to 2 ^ N wh
 | 4          | 2 ^ 4 = 16     |
 | ...        | ...            |
 
-## 1-Dimensional Visualization
+Note: A 2D SPT is often refered to as a "_Quadtree_." A 3D SPT is often refered to as an "_Octree_."
+
+## 1-Dimensional Omnitree
 
 Max # Children = 2 ^ 1 = 2
 
+### Visualization
+
 ![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%201D.svg)
 
-Code Example
-Omnitree
+### Code Example
+
+Here is an example of a 1D SPT that stores Employee instances sorted along their FirstName... 
+```csharp
+public class Employee
+{
+    public string FirstName;
+    public string LastName;
+    public DateTime DateOfBirth;
+    public DateTime StartDate;
+}
+
+IOmnitreePoints<Employee, string> omnitree = new OmnitreePointsLinked<Employee, string>(
+    (Employee employee, out string firstName) => { firstName = employee.FirstName; });
+
+omnitree.Add(new Employee()
+{
+    FirstName = "Dixie",
+    LastName = "Normous",
+    DateOfBirth = new DateTime(2000, 8, 30),
+    StartDate = new DateTime(2010, 5, 7),
+});
+```
