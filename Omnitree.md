@@ -1,7 +1,15 @@
 An omnitree is an N-D spacial partitioning tree (SPT). It allows sorting along multiple dimensions. An SPT works by continually dividing spaces so that massive culling can be performed based on the spacial groupings.
 
-## Visualizations
+The maximum number of children any node will have in an SPT is equal to 2 ^ N where "N" is the number of dimensions the tree is sorting on. Here is a table showing the maximum number of child nodes per sorting dimensions:
 
-1-Dimensional
+| Dimensions | Max # Children |
+|------------|----------------|
+| 1          | 2 ^ 1 = 2      |
+| 2          | 2 ^ 2 = 4      |
+| 3          | 2 ^ 3 = 8      |
+| 4          | 2 ^ 4 = 16     |
+
+### 1-Dimensional Visualization
 
 ![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%201D.svg)
+
