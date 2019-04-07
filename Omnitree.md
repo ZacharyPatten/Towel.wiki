@@ -4,4 +4,4 @@ An omnitree is an N-D spacial partitioning tree (SPT). It allows sorting along m
 
 1-Dimensional
 
-
+![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%201D.svg)
