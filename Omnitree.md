@@ -56,3 +56,8 @@ omnitree.Add(new Employee()
 // print all the employees with first names from "A" to "F"
 omnitree.Stepper(employee => Console.WriteLine(employee.FirstName), "A", "F");
 ```
+## 2-Dimensional Omnitree (aka Quadtree)
+
+Max # Children = 2 ^ 2 = 4
+
+![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%202D.svg)
