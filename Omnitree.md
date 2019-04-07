@@ -44,4 +44,15 @@ omnitree.Add(new Employee()
     DateOfBirth = new DateTime(2000, 8, 30),
     StartDate = new DateTime(2010, 5, 7),
 });
+
+omnitree.Add(new Employee()
+{
+    FirstName = "Harry",
+    LastName = "Cox",
+    DateOfBirth = new DateTime(1990, 3, 15),
+    StartDate = new DateTime(2013, 8, 20),
+});
+
+// print all the employees with first names from "A" to "F"
+omnitree.Stepper(employee => Console.WriteLine(employee.FirstName), "A", "F");
 ```
