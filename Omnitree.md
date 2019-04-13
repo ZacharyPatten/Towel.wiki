@@ -20,7 +20,7 @@ Max # Children = 2 ^ 1 = 2
 
 ### Visualization
 
-![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%201D.svg)
+![](https://github.com/ZacharyPatten/Towel/blob/master/Documentation/Resources/Omnitree%20Example%201D.svg)
 
 ### Code Example
 
@@ -66,4 +66,4 @@ omnitree.Remove("F", "Z");
 
 Max # Children = 2 ^ 2 = 4
 
-![](https://github.com/ZacharyPatten/Towel/blob/master/WikiFiles/Omnitree%20Example%202D.svg)
+![](https://github.com/ZacharyPatten/Towel/blob/master/Documentation/Resources/Omnitree%20Example%202D.svg)
